@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-card">
+
+        <h1>Weather App</h1>
+
+        <!-- Search Section -->
+
+        <div class="search">
+
+            <input type="text"
+                   id="cityInput"
+                   placeholder="Enter city name">
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+        <!-- Error Message -->
+
+        <p id="errorMessage"></p>
+
+        <!-- Weather Information -->
+
+        <div id="weatherInfo" hidden>
+
+            <img id="weatherIcon" alt="Weather Icon">
+
+            <h2 id="temperature"></h2>
+
+            <h3 id="cityName"></h3>
+
+            <p id="country"></p>
+
+            <p id="condition"></p>
+
+            <!-- Additional Weather Details -->
+
+            <div class="details">
+
+                <div class="detail-box">
+
+                    <span>💧</span>
+
+                    <h3 id="humidity"></h3>
+
+                    <p>Humidity</p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <span>🌬️</span>
+
+                    <h3 id="windSpeed"></h3>
+
+                    <p>Wind Speed</p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <span>🌡️</span>
+
+                    <h3 id="feelsLike"></h3>
+
+                    <p>Feels Like</p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <span>☀️</span>
+
+                    <h3 id="uvIndex"></h3>
+
+                    <p>UV Index</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
