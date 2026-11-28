@@ -2,7 +2,7 @@
 const apiKey = "c1ccaf4e2d504208a9951600262111";
 
 const apiUrl =
-    "https://api.weatherapi.com/v1/current.json?key";
+    "https://api.weatherapi.com/v1/current.json";
 
 const cityInput = document.getElementById("cityInput");
 
